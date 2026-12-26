@@ -140,6 +140,3 @@ HR-Management-System-SQL
 
 - **GitHub:** https://github.com/nitin-sonawane03
 
-## Credits
-
-Original project by P Ranjith Kumar, used under the MIT License.
